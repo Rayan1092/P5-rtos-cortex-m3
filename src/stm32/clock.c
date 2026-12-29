@@ -30,7 +30,7 @@
 // enable gpio port A, C and USART1
 #define IOPAEN (1 << 2)
 #define IOPCEN (1 << 4)
-#define USARTEN1 (1 << 14)
+// #define USARTEN1 (1 << 14)
 
 // GPIO C Configurable register high (CRH)
 #define GPIOCCRH (*(volatile unsigned long *)(GPIOCBASE + CRHOFFSET))
